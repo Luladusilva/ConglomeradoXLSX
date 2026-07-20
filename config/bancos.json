@@ -1,0 +1,164 @@
+{
+  "columnas_salida": [
+    "Fecha",
+    "Tipo Op",
+    "Monto",
+    "Saldo",
+    "N° Op",
+    "Documento",
+    "Destino (Resp.)",
+    "Concepto",
+    "Banco"
+  ],
+
+  "bancos": {
+
+    "BCP": {
+      "nombre":"BCP",
+      "header_row": 5,
+      "data_start_row": 6,
+      "firma": ["Fecha", "Descripción operación", "Monto", "Saldo"],
+
+      "columnas": {
+        "Fecha": "Fecha",
+        "Descripcion operacion": "Concepto",
+        "Descripcion": "Concepto",
+        "Descripción operación": "Concepto",
+        "Monto": "Monto",
+        "Saldo": "Saldo",
+        "Operacion numero": "N° Op",
+        "Operacion - Numero": "N° Op",
+        "Operación - Número": "N° Op",
+        "Operación - Número": "N° Op"
+      },
+
+      "tipo_operacion": {
+        "metodo": "signo"
+      },
+
+      "saldo": {
+        "metodo": "directo"
+      }
+
+    },
+
+    "BANBIF": {
+      "nombre":"BANBIF",
+      "header_row": 1,
+      "data_start_row": 2,
+      "firma": ["Fecha", "Descripción", "Monto", "Saldo"],
+
+      "columnas": {
+        "Fecha": "Fecha",
+        "Descripcion": "Concepto",
+        "Descrip": "Concepto",
+        "Descrip.": "Concepto",
+        "Monto": "Monto",
+        "Saldo": "Saldo",
+        "No. Referencia": "N° Op",
+        "No. Ref.": "N° Op",
+        "No. Referencia": "N° Op",
+        "Referencia": "N° Op"
+      },
+
+      "tipo_operacion": {
+        "metodo": "signo"
+      },
+
+      "saldo": {
+        "metodo": "directo"
+      }
+    },
+
+    "CAJA_AQP": {
+    
+      "nombre":"CAJA_AQP",
+      "header_row": 1,
+      "data_start_row": 2,
+      "firma": ["fecha", "concepto", "referencia", "saldo"],
+
+      "columnas": {
+        "Fecha": "Fecha",
+        "Hora": "Fecha",
+        "Concepto": "Concepto",
+        "Referencia": "N° Op",
+        "Retiro": "Retiro",
+        "Deposito": "Deposito",
+        "Saldo": "Saldo"
+      },
+
+      "tipo_operacion": {
+        "metodo": "retiro_deposito"
+      },
+
+      "saldo": {
+        "metodo": "directo"
+      }
+    },
+
+    "INTERBANK": {
+
+      "nombre":"INTERBANK",
+      "header_row": 12,
+      "data_start_row": 13,
+      "firma": ["Fecha de operación", "Descripción", "Cargo", "Abono", "Saldo contable"],
+
+      "columnas": {
+        "Fecha de operacion": "Fecha",
+        "Fecha de operación": "Fecha",
+        "Fecha de proceso": "Fecha",
+        "Descripción": "Concepto",
+        "Descripcion": "Concepto",
+        "Movimiento": "Concepto",
+        "Cargo": "Cargo",
+        "Abono": "Abono",
+        "Saldo Contable": "Saldo",
+        "Saldo contable": "Saldo",
+        "Nro. de operacion": "N° Op",
+        "Nro. de operación": "N° Op",
+        "Numero de operacion": "N° Op"
+      },
+
+      "tipo_operacion": {
+        "metodo": "cargo_abono"
+      },
+
+      "saldo": {
+        "metodo": "directo"
+      }
+    },
+
+    "BBVA": {
+
+      "nombre":"BBVA",
+      "header_row": 11,
+      "data_start_row": 13,
+      "firma": ["F. Operación", "Concepto", "Importe"],
+
+      "columnas": {
+        "F. Operacion": "Fecha",
+        "F. Operación": "Fecha",
+        "F. Valor": "Fecha",
+        "Código": "N° Op",
+        "Codigo": "N° Op",
+        "N°. Doc.": "N° Op",
+        "Nro. Doc.": "N° Op",
+        "Concepto": "Concepto",
+        "Importe": "Monto",
+        "Monto": "Monto"
+      },
+
+      "tipo_operacion": {
+        "metodo": "signo"
+      },
+
+      "saldo": {
+        "metodo": "calcular",
+        "saldo_inicial": "F12",
+        "saldo_final": "FULTIMA"
+      }
+
+    }
+
+  }
+}
